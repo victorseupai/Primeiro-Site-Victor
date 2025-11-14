@@ -1,0 +1,68 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+
+}
+
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+color: #f6f5fa;
+background-image: url('hb.jpeg');
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+background-attachment: fixed;
+-webkit-text-stroke-color: rgb(10, 10, 10);
+-webkit-text-stroke-width: 2px;
+font-size: 35px;
+
+}
+
+                                                                                                                                                                        */
+main, header, footer, section {
+background-color: rgba(31, 26, 26, 0.95);
+border-radius: 10px;
+box-shadow: 0 8px 20px rgba(211, 16, 16, 0.9);
+max-width: 900px;
+margin: 20px auto;
+padding: 20px 30px;
+background-image: url();
+}
+
+/* Header */
+header {
+    text-align: center;
+      color: #fff;
+        background-color: rgba(0, 64, 128, 0.9);
+           box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        padding: 30px 20px;
+      font-weight: 600;
+    letter-spacing: 1.2px;
+    border: 3px solid rgb(239, 239, 239); 
+}
+
+
+header p {
+    font-style: italic;
+      margin-top: 5px;
+    font-size: 1.1rem;
+   border: 3px solid black; 
+}
+
+nav {
+    margin-top: 15px;
+      display: flex;
+         justify-content: center;
+      flex-wrap: wrap;
+    gap: 15px;
+}
+
+.botao-grande {
+
+  height: 50px;
+  width: 80px;
+}
